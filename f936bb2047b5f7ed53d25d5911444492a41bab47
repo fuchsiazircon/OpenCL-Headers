@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "499257bb_c91b56e2",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-09T19:03:47Z",
+      "side": 1,
+      "message": "2021 (unless you got this from upstream.",
+      "revId": "f936bb2047b5f7ed53d25d5911444492a41bab47",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "140c20a8_c66b33ca",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-11-09T19:03:47Z",
+      "side": 1,
+      "message": "Format this file.",
+      "revId": "f936bb2047b5f7ed53d25d5911444492a41bab47",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
