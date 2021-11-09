@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bca2ad6_9d0c08b3",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T19:09:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "499257bb_c91b56e2",
+      "revId": "f936bb2047b5f7ed53d25d5911444492a41bab47",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "140c20a8_c66b33ca",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-11-09T19:03:47Z",
       "side": 1,
       "message": "Format this file.",
+      "revId": "f936bb2047b5f7ed53d25d5911444492a41bab47",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4903b736_fd08abb2",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 40254
+      },
+      "writtenOn": "2021-11-09T19:09:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "140c20a8_c66b33ca",
       "revId": "f936bb2047b5f7ed53d25d5911444492a41bab47",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
